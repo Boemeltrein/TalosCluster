@@ -55,7 +55,6 @@ spec:
             widget:
               version: 2
               custom:
-                url: "https://plex.plex.svc.cluster.local:32400"
                 key: "${HP_API_PLEX}"
         rules:
           - backendRefs:

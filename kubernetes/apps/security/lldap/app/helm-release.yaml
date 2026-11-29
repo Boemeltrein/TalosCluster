@@ -56,6 +56,14 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - lldap.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "LLDAP"
+            description: "User and group management"
+            group: "Security"
+            widget:
+              enabled: false
 
     persistence:
       data:

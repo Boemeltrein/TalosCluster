@@ -28,6 +28,14 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - zwave.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "Z-Wave JS UI"
+            description: "Z-Wave device management"
+            group: "Network"
+            widget:
+              enabled: false
 
     persistence:
       config:

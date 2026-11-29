@@ -33,5 +33,16 @@ spec:
         enabled: true
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
+        annotations:
+          gethomepage.dev/external: "true"
         hostnames:
           - denon.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "Denon"
+            description: "AV receiver"
+            group: "Media"
+            icon: "mdi-speaker"
+            widget:
+              enabled: false
