@@ -6,7 +6,6 @@ metadata:
 type: Opaque
 stringData:
   DOMAIN: example.invalid
-  BASE_DOMAIN: example.invalid
   EMAIL: ci@example.invalid
   IP_BLOCKY: "192.0.2.10"
   IP_HERMITCRAFT: "192.0.2.11"
