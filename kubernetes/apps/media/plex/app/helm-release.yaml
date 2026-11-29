@@ -51,6 +51,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Media streaming"
             group: "Media"
             widget:
               version: 2

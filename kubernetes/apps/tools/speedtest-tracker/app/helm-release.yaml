@@ -49,6 +49,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Internet speed history"
             group: "Network"
             widget:
               type: speedtest

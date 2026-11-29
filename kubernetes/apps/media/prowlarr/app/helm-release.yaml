@@ -36,6 +36,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Indexer management"
             group: "Arr"
             weight: 3
             widget:

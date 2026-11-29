@@ -39,6 +39,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "TV series management"
             group: "Arr"
             weight: 1
             widget:

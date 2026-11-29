@@ -28,6 +28,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Subtitle management"
             group: "Arr"
             weight: 5
             widget:

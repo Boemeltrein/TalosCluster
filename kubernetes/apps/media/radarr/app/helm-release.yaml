@@ -36,6 +36,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Movie management"
             group: "Arr"
             weight: 2
             widget:

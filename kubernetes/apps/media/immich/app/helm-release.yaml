@@ -31,6 +31,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Photo and video library"
             group: "Media"
             widget:
               custom:

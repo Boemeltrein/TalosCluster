@@ -42,6 +42,7 @@ spec:
         integrations:
           homepage:
             enabled: true
+            description: "Usenet downloads"
             group: "Arr"
             weight: 4
             widget:
