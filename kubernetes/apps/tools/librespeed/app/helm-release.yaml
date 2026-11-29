@@ -25,6 +25,14 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames: 
           - librespeed.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "LibreSpeed"
+            description: "Network speed test"
+            group: "Tools"
+            widget:
+              enabled: false
 
     resources:
       requests:

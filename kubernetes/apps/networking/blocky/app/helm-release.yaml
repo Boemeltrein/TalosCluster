@@ -28,6 +28,21 @@ spec:
             path: ""
         hostnames:
           - blocky.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "Blocky"
+            description: "DNS filtering"
+            group: "Network"
+            widget:
+              type: customapi
+              url: "http://blocky.blocky.svc.cluster.local:4000/api/blocking/status"
+              custom:
+                mappings.0.field: enabled
+                mappings.0.label: "Blocking (1=on)"
+                mappings.0.format: number
+                # Convert the API boolean to a visible numeric value.
+                mappings.0.scale: "1"
 
     service:    
       dns:

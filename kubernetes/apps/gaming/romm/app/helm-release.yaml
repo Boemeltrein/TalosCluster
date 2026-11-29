@@ -48,6 +48,15 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - romm.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "RomM"
+            description: "Retro game library"
+            group: "Gaming"
+            widget:
+              type: romm
+              url: "http://romm.romm.svc.cluster.local:10680"
 
     persistence:
       config:

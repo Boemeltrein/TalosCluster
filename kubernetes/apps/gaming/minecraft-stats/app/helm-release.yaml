@@ -47,6 +47,14 @@ spec:
         hostnames:
           - mcstats.${DOMAIN}
         integrations:
+          homepage:
+            enabled: true
+            name: "Minecraft Stats"
+            description: "Minecraft player statistics"
+            group: "Gaming"
+            icon: "mdi-chart-bar"
+            widget:
+              enabled: false
           envoy:
             enabled: true
             auth:

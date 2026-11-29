@@ -25,6 +25,15 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - status.${DOMAIN}
+        integrations:
+          homepage:
+            enabled: true
+            name: "Gatus"
+            description: "Service availability and uptime"
+            group: "Cluster"
+            widget:
+              type: gatus
+              url: "http://gatus.gatus.svc.cluster.local:8080"
 
     sidecar:
       enable: true
