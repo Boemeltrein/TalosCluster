@@ -54,6 +54,7 @@ spec:
             group: "Media"
             widget:
               custom:
+                url: "https://plex.${DOMAIN}"
                 key: "${HP_API_PLEX}"
         rules:
           - backendRefs:
