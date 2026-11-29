@@ -51,7 +51,10 @@ spec:
             enabled: true
             group: "Network"
             widget:
-              type: "speedtest"
+              type: speedtest
+              version: 2
+              custom:
+                key:HP_API_SPEEDTESTTRACKER: ${HP_API_SPEEDTESTTRACKER}
 
     persistence:
       config:
