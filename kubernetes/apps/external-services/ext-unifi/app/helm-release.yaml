@@ -33,6 +33,8 @@ spec:
         enabled: true
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
+        annotations:
+          gethomepage.dev/external: "true"
         hostnames:
           - unifi.${DOMAIN}
         integrations:
