@@ -43,6 +43,7 @@ spec:
             group: "Network"
             icon: "https://avatars.githubusercontent.com/u/53482242"
             widget:
+              version: 2
               custom:
                 type: "truenas"
                 key: "${HP_API_TRUENAS}"
