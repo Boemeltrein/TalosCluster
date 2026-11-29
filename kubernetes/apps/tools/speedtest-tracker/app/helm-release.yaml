@@ -46,15 +46,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - speedtest-tracker.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Network"
-            widget:
-              type: speedtest
-              version: 2
-              custom:
-                key: ${HP_API_SPEEDTESTTRACKER}
 
     persistence:
       config:

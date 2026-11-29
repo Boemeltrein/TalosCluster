@@ -48,14 +48,6 @@ spec:
             conditions: ["[STATUS] == 401"]
         hostnames:
           - plex.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Media"
-            widget:
-              version: 2
-              custom:
-                key: "${HP_API_PLEX}"
         rules:
           - backendRefs:
               - group: gateway.envoyproxy.io

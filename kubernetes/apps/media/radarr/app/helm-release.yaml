@@ -33,14 +33,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - radarr.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Arr"
-            weight: 2
-            widget:
-              custom:
-                key: "${HP_API_RADARR}"
 
     persistence:
       config:

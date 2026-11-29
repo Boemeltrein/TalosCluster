@@ -33,14 +33,6 @@ spec:
         hostnames:
           - dynmap.${DOMAIN}
         integrations:
-          homepage:
-            enabled: true
-            name: "Dynmap"
-            description: "Minecraft world map"
-            group: "Gaming"
-            icon: "mdi-map-outline"
-            widget:
-              enabled: false
           envoy:
             enabled: true
             auth:

@@ -28,14 +28,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - immich.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Media"
-            widget:
-              custom:
-                key: "${HP_API_IMMICH}"
-                version: "2"
 
     persistence:
       library:

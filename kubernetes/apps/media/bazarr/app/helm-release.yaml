@@ -25,14 +25,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - bazarr.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Arr"
-            weight: 5
-            widget:
-              custom:
-                key: "${HP_API_BAZARR}"
 
     persistence:
       config:

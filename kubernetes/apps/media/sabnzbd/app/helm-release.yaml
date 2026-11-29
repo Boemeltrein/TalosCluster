@@ -39,14 +39,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - sabnzbd.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Arr"
-            weight: 4
-            widget:
-              custom:
-                key: "${HP_API_SABNZBD}"
 
     persistence:
       config:

@@ -33,14 +33,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - prowlarr.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Arr"
-            weight: 3
-            widget:
-              custom:
-                key: "${HP_API_PROWLARR}"
 
     persistence:
       config:

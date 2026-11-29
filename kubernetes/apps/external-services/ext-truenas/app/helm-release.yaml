@@ -33,23 +33,8 @@ spec:
         enabled: true
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
-        annotations:
-          gethomepage.dev/external: "true"
         hostnames:
           - truenas.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "TrueNAS"
-            description: "Network Attached Storage"
-            group: "Network"
-            icon: "https://avatars.githubusercontent.com/u/53482242"
-            widget:
-              version: 2
-              custom:
-                type: "truenas"
-                key: "${HP_API_TRUENAS}"
-                enablePools: "true"
         rules:
           - backendRefs:
               - group: gateway.envoyproxy.io

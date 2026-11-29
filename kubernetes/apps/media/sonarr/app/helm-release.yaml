@@ -36,14 +36,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - sonarr.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            group: "Arr"
-            weight: 1
-            widget:
-              custom:
-                key: "${HP_API_SONARR}"
 
     persistence:
       config:
