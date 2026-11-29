@@ -54,7 +54,7 @@ spec:
               type: speedtest
               version: 2
               custom:
-                key:HP_API_SPEEDTESTTRACKER: ${HP_API_SPEEDTESTTRACKER}
+                key: ${HP_API_SPEEDTESTTRACKER}
 
     persistence:
       config:
