@@ -56,7 +56,6 @@ spec:
             group: "Gaming"
             widget:
               type: romm
-              url: "http://romm.romm.svc.cluster.local:10680"
 
     persistence:
       config:
