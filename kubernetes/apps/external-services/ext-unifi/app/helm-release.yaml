@@ -38,7 +38,7 @@ spec:
         integrations:
           homepage:
             enabled: true
-            name: "Unify"
+            name: "Unifi"
             description: "Cloud Gateway Ultra"
             group: "Network"
             icon: "https://logos-world.net/wp-content/uploads/2025/01/UniFi-Logo.png"
