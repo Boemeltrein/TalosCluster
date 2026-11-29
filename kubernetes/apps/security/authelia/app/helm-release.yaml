@@ -32,14 +32,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - auth.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "Authelia"
-            description: "Account and authentication portal"
-            group: "Security"
-            widget:
-              enabled: false
 
     persistence:
       config:

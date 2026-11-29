@@ -44,14 +44,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - guacamole.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "Guacamole"
-            description: "Remote desktop access"
-            group: "Tools"
-            widget:
-              enabled: false
 
     guacamole:
       general:

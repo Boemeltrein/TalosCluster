@@ -29,14 +29,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - minio.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "AIStor"
-            description: "Object storage console"
-            group: "Cluster"
-            widget:
-              enabled: false
       api:
         enabled: true
         gateway: envoy-internal

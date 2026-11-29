@@ -25,14 +25,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - metube.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "MeTube"
-            description: "Video downloader"
-            group: "Media"
-            widget:
-              enabled: false
 
     persistence:
       config:

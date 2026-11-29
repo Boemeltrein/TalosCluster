@@ -28,14 +28,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - homeassistant.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            description: "Home automation"
-            group: "Network"
-            widget:
-              custom:
-                key: "${HP_API_HASS}"
 
     persistence:
       config:

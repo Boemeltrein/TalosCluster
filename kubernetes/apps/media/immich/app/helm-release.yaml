@@ -28,15 +28,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - immich.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            description: "Photo and video library"
-            group: "Media"
-            widget:
-              custom:
-                key: "${HP_API_IMMICH}"
-                version: "2"
 
     persistence:
       library:

@@ -34,7 +34,6 @@ spec:
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
         annotations:
-          gethomepage.dev/external: "true"
           gatus.home-operations.com/endpoint: |-
             conditions: ["[STATUS] == 401"]
         hostnames:
@@ -44,15 +43,6 @@ spec:
               - group: gateway.envoyproxy.io
                 kind: Backend
                 name: ext-plugwise-external-service
-        integrations:
-          homepage:
-            enabled: true
-            name: "Plugwise"
-            description: "Heating control"
-            group: "Network"
-            icon: "mdi-thermostat"
-            widget:
-              enabled: false
 
     extraTpl:
       - apiVersion: gateway.envoyproxy.io/v1alpha1

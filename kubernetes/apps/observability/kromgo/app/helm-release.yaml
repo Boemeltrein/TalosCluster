@@ -25,14 +25,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - kromgo.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "Kromgo"
-            description: "Cluster badges and graphs"
-            group: "Cluster"
-            widget:
-              enabled: false
 
     kromgo:
       defaults:

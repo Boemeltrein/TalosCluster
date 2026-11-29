@@ -43,14 +43,6 @@ spec:
           certManager:
             enabled: true
             certificateIssuer: cloudflare
-          homepage:
-            enabled: true
-            group: "Network"
-            widget:
-              type: "speedtest"
-              version: 2
-              custom:
-                key: "DNKx2y4mJdIcPu9nV3aqBjvDaiyJohe8VfxDpzdQ173e91e5"
 
     persistence:
       varrun:

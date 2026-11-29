@@ -33,22 +33,8 @@ spec:
         enabled: true
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
-        annotations:
-          gethomepage.dev/external: "true"
         hostnames:
           - unifi.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "Unifi"
-            description: "Cloud Gateway Ultra"
-            group: "Network"
-            icon: "https://logos-world.net/wp-content/uploads/2025/01/UniFi-Logo.png"
-            widget:
-              custom:
-                type: "unifi"
-                username: "${HP_UNIFI_USER}"
-                password: "${HP_UNIFI_PASS}"
         rules:
           - backendRefs:
               - group: gateway.envoyproxy.io

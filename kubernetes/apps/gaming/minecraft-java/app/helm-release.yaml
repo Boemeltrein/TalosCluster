@@ -140,14 +140,6 @@ spec:
         hostnames:
           - bluemap.${DOMAIN}
         integrations:
-          homepage:
-            enabled: true
-            name: "BlueMap"
-            description: "3D Minecraft map"
-            group: "Gaming"
-            icon: "mdi-map"
-            widget:
-              enabled: false
           envoy:
             enabled: true
             auth:

@@ -7,5 +7,3 @@ resources:
   - cloudflared/ks.yaml
   - cloudflareddns/ks.yaml
   - envoy-gateway/ks.yaml
-  - nginx-external/ks.yaml
-  - nginx-internal/ks.yaml

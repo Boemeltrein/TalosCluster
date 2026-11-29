@@ -25,14 +25,6 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - pgadmin.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "pgAdmin"
-            description: "PostgreSQL administration"
-            group: "Tools"
-            widget:
-              enabled: false
 
     workload:
       main:

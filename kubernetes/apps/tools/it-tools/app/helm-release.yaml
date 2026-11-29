@@ -28,11 +28,3 @@ spec:
         gatewayNamespace: envoy-gateway
         hostnames:
           - it-tools.${DOMAIN}
-        integrations:
-          homepage:
-            enabled: true
-            name: "IT Tools"
-            description: "Developer utilities"
-            group: "Tools"
-            widget:
-              enabled: false
