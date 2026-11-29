@@ -53,8 +53,9 @@ spec:
             enabled: true
             group: "Media"
             widget:
+              version: 2
               custom:
-                url: "https://plex.${DOMAIN}"
+                url: "https://plex.plex.svc:32400"
                 key: "${HP_API_PLEX}"
         rules:
           - backendRefs:
