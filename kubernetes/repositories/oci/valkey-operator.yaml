@@ -12,4 +12,4 @@ spec:
     operation: copy
   url: oci://ghcr.io/valkey-io/valkey-helm/valkey-operator
   ref:
-    tag: 0.9.0
+    tag: 0.10.1
