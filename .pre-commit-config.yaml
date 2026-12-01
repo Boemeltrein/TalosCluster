@@ -1,0 +1,14 @@
+---
+repos:
+  - repo: https://github.com/home-operations/flate
+    rev: v0.8.1
+    hooks:
+      - id: flate
+        files: ^(kubernetes/|ci/flate/)
+        args:
+          - --path=./kubernetes/flux-entry
+          - --supply=./ci/flate/inputs.yaml
+          - --allow-missing-kinds=Secret
+          - --api-versions=gateway.envoyproxy.io/v1alpha1/SecurityPolicy
+          - --api-versions=barmancloud.cnpg.io/v1/ObjectStore
+          - --api-versions=gateway.networking.k8s.io/v1/ListenerSet
