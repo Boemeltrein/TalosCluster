@@ -55,6 +55,26 @@ spec:
             main:
               env:
                 HOMEPAGE_ALLOWED_HOSTS: "homepage.${DOMAIN}"
+              envFrom:
+                - secretRef:
+                    name: credentials
+
+    secret:
+      credentials:
+        enabled: true
+        data:
+          HOMEPAGE_VAR_TRUENAS_KEY: "${HP_API_TRUENAS}"
+          HOMEPAGE_VAR_UNIFI_USER: "${HP_UNIFI_USER}"
+          HOMEPAGE_VAR_UNIFI_PASS: "${HP_UNIFI_PASS}"
+          HOMEPAGE_VAR_HASS_KEY: "${HP_API_HASS}"
+          HOMEPAGE_VAR_PLEX_KEY: "${HP_API_PLEX}"
+          HOMEPAGE_VAR_IMMICH_KEY: "${HP_API_IMMICH}"
+          HOMEPAGE_VAR_SONARR_KEY: "${HP_API_SONARR}"
+          HOMEPAGE_VAR_RADARR_KEY: "${HP_API_RADARR}"
+          HOMEPAGE_VAR_BAZARR_KEY: "${HP_API_BAZARR}"
+          HOMEPAGE_VAR_SABNZBD_KEY: "${HP_API_SABNZBD}"
+          HOMEPAGE_VAR_PROWLARR_KEY: "${HP_API_PROWLARR}"
+          HOMEPAGE_VAR_SPEEDTEST_KEY: "${HP_API_SPEEDTESTTRACKER}"
 
     resources:
       requests:
