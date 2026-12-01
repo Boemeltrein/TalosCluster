@@ -5,7 +5,9 @@ repos:
     hooks:
       - id: check-merge-conflict
       - id: trailing-whitespace
+        exclude: '(\.(secret|sops)\.ya?ml$|^talos/generated/)'
       - id: end-of-file-fixer
+        exclude: '(\.(secret|sops)\.ya?ml$|^talos/generated/)'
       - id: check-yaml
         args: [--allow-multiple-documents, --unsafe]
 
