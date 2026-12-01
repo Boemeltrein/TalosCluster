@@ -1,9 +1,12 @@
 ---
 repos:
-  - repo: https://github.com/home-operations/flate
-    rev: v0.8.1
+  - repo: local
     hooks:
       - id: flate
+        name: Check flux resources with flate
+        entry: flate test all
+        language: system
+        pass_filenames: false
         files: ^(kubernetes/|ci/flate/)
         args:
           - --path=./kubernetes/flux-entry
