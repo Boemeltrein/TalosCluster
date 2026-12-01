@@ -67,15 +67,3 @@ stringData:
   S3_AISTOR_ACCESKEY: "ci-dummy-access-key"
   S3_AISTOR_SECRETKEY: "ci-dummy-secret-key"
   S3_AISTOR_ENCRKEY: "ci-dummy-encryption-key"
-
----
-apiVersion: source.toolkit.fluxcd.io/v1
-kind: GitRepository
-metadata:
-  name: cluster
-  namespace: flux-system
-spec:
-  interval: 1h
-  url: ssh://git@github.com/Boemeltrein/TalosCluster.git
-  ref:
-    branch: main
