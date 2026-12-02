@@ -4,7 +4,7 @@ allowedRoles:
   - os:admin
 allowedKubernetesNamespaces:
   - system-upgrade
-  - actions-runner-system  
+  - actions-runner-system
 ---
 apiVersion: v1alpha1
 kind: KubeAPIServerConfig
@@ -39,7 +39,7 @@ config:
       plugins:
         score:
           disabled:
-            - name: ImageLocality     
+            - name: ImageLocality
 ---
 apiVersion: v1alpha1
 kind: KubeProxyConfig
@@ -63,4 +63,3 @@ configuration:
       - snapshot-controller
       - volsync
       - flux-system
-

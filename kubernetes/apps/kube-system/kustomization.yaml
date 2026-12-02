@@ -10,4 +10,3 @@ resources:
   - metrics-server/ks.yaml
   - namespace.yaml
   - node-feature-discovery/ks.yaml
-

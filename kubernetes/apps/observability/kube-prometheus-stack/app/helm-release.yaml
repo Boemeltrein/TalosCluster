@@ -22,14 +22,14 @@ spec:
       upgradeJob:
         enabled: true
         forceConflicts: true
-    
+
     alertmanager:
       enabled: true
       route:
         main:
           annotations:
             gatus.home-operations.com/endpoint: |
-              name: alertmanager        
+              name: alertmanager
           enabled: true
           parentRefs:
             - name: envoy-internal
@@ -46,7 +46,7 @@ spec:
               # storageClassName: longhorn
               resources:
                 requests:
-                  storage: 1Gi        
+                  storage: 1Gi
 
     # grafana:
     #   enabled: false
@@ -61,7 +61,7 @@ spec:
       defaultDashboardsTimezone: Europe/Amsterdam
       operator:
         dashboardsConfigMapRefEnabled: true
-        folder: "Kube Prometheus Stack 📊" 
+        folder: "Kube Prometheus Stack 📊"
         matchLabels:
           dashboards: grafana
 
@@ -112,7 +112,7 @@ spec:
         # - ingressclasses
         # - clusterrolebindings
         # - clusterroles
-        # - roles      
+        # - roles
       prometheus:
         monitor:
           enabled: true
@@ -145,7 +145,7 @@ spec:
               - imagerepositories
               - imagepolicies
               - imageupdateautomations
-            verbs: [ "list", "watch" ]      
+            verbs: [ "list", "watch" ]
       customResourceState:
         enabled: true
         config:
@@ -418,7 +418,7 @@ spec:
         main:
           annotations:
             gatus.home-operations.com/endpoint: |
-              name: prometheus        
+              name: prometheus
           enabled: true
           parentRefs:
             - name: envoy-internal
@@ -450,7 +450,7 @@ spec:
               # storageClassName: longhorn
               resources:
                 requests:
-                  storage: 100Gi  
+                  storage: 100Gi
 
     cleanPrometheusOperatorObjectNames: true
 

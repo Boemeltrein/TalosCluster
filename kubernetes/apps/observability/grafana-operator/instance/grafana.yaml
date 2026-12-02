@@ -31,7 +31,7 @@ spec:
     server:
       enable_gzip: "true"
   disableDefaultAdminSecret: true
-  disableDefaultSecurityContext: All    
+  disableDefaultSecurityContext: All
   deployment:
     spec:
       strategy:
@@ -72,7 +72,7 @@ spec:
     metadata:
       annotations:
         gatus.home-operations.com/endpoint: |
-          name: grafana  
+          name: grafana
     spec:
       parentRefs:
         - name: envoy-internal

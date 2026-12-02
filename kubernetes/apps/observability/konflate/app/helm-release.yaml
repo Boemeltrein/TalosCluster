@@ -20,7 +20,7 @@ spec:
       repo: github://Boemeltrein/TalosCluster
       clusterPath: ./kubernetes/flux-entry
       closedPrMax: 0
-      closedPrTtl: 720h      
+      closedPrTtl: 720h
       statusChecks: true
       prComments: true
       publicUrl: https://konflate.${DOMAIN}

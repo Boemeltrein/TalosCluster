@@ -22,4 +22,3 @@ spec:
       rbacPrometheus: false
       serviceMonitor:
         enabled: true
-

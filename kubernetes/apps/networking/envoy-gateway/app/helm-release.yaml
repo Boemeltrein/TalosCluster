@@ -10,7 +10,7 @@ spec:
   chartRef:
     kind: OCIRepository
     name: envoy-gateway
-    namespace: flux-system   
+    namespace: flux-system
   values:
     global:
       imageRegistry: mirror.gcr.io
@@ -22,4 +22,4 @@ spec:
             deploy:
               type: GatewayNamespace
         extensionApis:
-          enableBackend: true              
+          enableBackend: true

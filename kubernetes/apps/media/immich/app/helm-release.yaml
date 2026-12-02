@@ -81,4 +81,4 @@ spec:
           recovery:
             credentials: rustfs
           monitoring:
-            enablePodMonitor: true          
+            enablePodMonitor: true

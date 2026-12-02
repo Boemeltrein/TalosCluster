@@ -23,13 +23,13 @@ spec:
         enabled: true
         gateway: envoy-internal
         gatewayNamespace: envoy-gateway
-        hostnames: 
+        hostnames:
           - librespeed.${DOMAIN}
 
     resources:
       requests:
         cpu: 10m
-        
+
     persistence:
       config:
         volsync:

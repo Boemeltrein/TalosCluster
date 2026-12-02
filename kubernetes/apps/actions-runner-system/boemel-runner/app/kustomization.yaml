@@ -6,4 +6,3 @@ resources:
   - boemel-runner.secret.yaml
   - helm-release.yaml
   - rbac.yaml
-

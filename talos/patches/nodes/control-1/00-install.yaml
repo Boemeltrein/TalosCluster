@@ -17,4 +17,3 @@ provisioning:
     # Exclude loop devices and installation media. Refine this to the intended
     # disk's serial or dev_path when more than one writable disk matches.
     match: disk.size <= 3u * TB && disk.transport != "" && !disk.readonly && !disk.cdrom && !disk.dev_path.startsWith("/dev/loop")
-

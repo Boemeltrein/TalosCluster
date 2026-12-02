@@ -26,7 +26,7 @@ spec:
       storageOverProvisioningPercentage: "100000"
       # Automatically upgrade volume engines after a Longhorn upgrade,
       # so old engine images can be cleaned up
-      concurrentAutomaticEngineUpgradePerNodeLimit: "3"      
+      concurrentAutomaticEngineUpgradePerNodeLimit: "3"
       # Percentage of the total allocatable CPU resources on each node to be reserved for each instance manager pod. The default value is {"v1":"12","v2":"12"}.
       guaranteedInstanceManagerCPU: 5
     persistence:
@@ -42,7 +42,7 @@ spec:
     longhornUI:
       replicas: "1"
     longhornGlobalManager:
-      replicas: "1"      
+      replicas: "1"
     metrics:
       serviceMonitor:
         enabled: true
@@ -50,7 +50,7 @@ spec:
       enabled: true
       annotations:
         gatus.home-operations.com/endpoint: |
-          name: longhorn      
+          name: longhorn
       parentRefs:
         - name: envoy-internal
           namespace: envoy-gateway

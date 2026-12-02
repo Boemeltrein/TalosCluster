@@ -54,9 +54,9 @@ metadata:
     gatus.home-operations.com/endpoint: |
       group: external
       client:
-        dns-resolver: "tcp://1.1.1.1:53" 
+        dns-resolver: "tcp://1.1.1.1:53"
       alerts:
-        - type: discord            
+        - type: discord
 spec:
   gatewayClassName: envoy
   infrastructure:
@@ -65,7 +65,7 @@ spec:
       metallb.io/loadBalancerIPs: ${ENVOY_EXTERNAL_IP}
   allowedListeners:
     namespaces:
-      from: All      
+      from: All
   listeners:
     - name: http
       protocol: HTTP
@@ -99,7 +99,7 @@ metadata:
         hide-url: true
         hide-hostname: true
       alerts:
-        - type: discord        
+        - type: discord
 spec:
   gatewayClassName: envoy
   infrastructure:
@@ -108,7 +108,7 @@ spec:
       metallb.io/loadBalancerIPs: ${ENVOY_INTERNAL_IP}
   allowedListeners:
     namespaces:
-      from: All      
+      from: All
   listeners:
     - name: http
       protocol: HTTP

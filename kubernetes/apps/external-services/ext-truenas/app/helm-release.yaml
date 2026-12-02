@@ -53,6 +53,6 @@ spec:
             name: ext-truenas-external-service
             port: 443
           appProtocols:
-            - gateway.envoyproxy.io/wss            
+            - gateway.envoyproxy.io/wss
           tls:
             insecureSkipVerify: true

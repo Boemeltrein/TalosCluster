@@ -10,7 +10,7 @@
       matchPackageNames: [
         "!/siderolabs/",
         "!/flux-operator/",
-        "!/flux-instance/",        
+        "!/flux-instance/",
         "!/longhorn/",
         "!/cilium/",
         "!/k3s-io/",
@@ -31,7 +31,7 @@
         "!/volsync/"
       ],
       automerge: true,
-      addLabels: ["automerge"]  
+      addLabels: ["automerge"]
     },
     {
       matchUpdateTypes: ["patch"],

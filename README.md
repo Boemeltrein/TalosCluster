@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧊 Personal Talos Kubernetes Cluster · Boemeltrein 
+# 🧊 Personal Talos Kubernetes Cluster · Boemeltrein
 
 *A self-hosted, GitOps-driven Kubernetes cluster built on Talos Linux, focused on reliability, observability, and clean automation.*
 
@@ -28,18 +28,18 @@
 
 ## 📌 Overview
 
-This repository contains the full **GitOps-managed configuration** for my personal Kubernetes cluster.  
+This repository contains the full **GitOps-managed configuration** for my personal Kubernetes cluster.
 The cluster runs on **Talos Linux** and is fully declarative: every component, application, and configuration is defined in Git and continuously reconciled using **FluxCD**.
 
-The cluster is deployed as a **single-node Talos Linux virtual machine running on a TrueNAS host**.  
+The cluster is deployed as a **single-node Talos Linux virtual machine running on a TrueNAS host**.
 The focus of this environment is learning, experimentation, and long-running homelab workloads rather than high availability.
 
 Key goals of this setup:
 
-* 🔁 **Reproducibility** – rebuild the entire cluster from Git  
-* 🔒 **Immutability & Security** – minimal OS, no SSH, API-driven management  
-* 📈 **Observability** – metrics, alerts, and status visibility  
-* 🤖 **Automation-first** – updates, deployments, and testing without manual intervention  
+* 🔁 **Reproducibility** – rebuild the entire cluster from Git
+* 🔒 **Immutability & Security** – minimal OS, no SSH, API-driven management
+* 📈 **Observability** – metrics, alerts, and status visibility
+* 🤖 **Automation-first** – updates, deployments, and testing without manual intervention
 
 ---
 
@@ -169,7 +169,7 @@ The Kubernetes cluster runs as a **single-node Talos Linux virtual machine hoste
 | **Storage**    | 2 TB virtual disk (ZFS sync disabled, sparse volume)       |
 | **GPU / PCIe** | —                                                          |
 
-> ⚠️ This environment is intentionally designed as a **single-node cluster**.  
+> ⚠️ This environment is intentionally designed as a **single-node cluster**.
 > High availability is not a design goal for this setup.
 
 ---
@@ -187,17 +187,17 @@ The Kubernetes cluster runs as a **single-node Talos Linux virtual machine hoste
 
 This cluster is heavily inspired by and built upon the excellent work of:
 
-* **TrueForge** – https://trueforge.org/  
-* **Home Operations** – https://github.com/home-operations  
+* **TrueForge** – https://trueforge.org/
+* **Home Operations** – https://github.com/home-operations
 
 Their open-source contributions and documentation made this setup possible.
 
 ---
 
-> ⚠️ **Note**  
-> This repository is public for transparency and learning purposes.  
-> Secrets and credentials **are stored in Git in encrypted form** using **SOPS**.  
+> ⚠️ **Note**
+> This repository is public for transparency and learning purposes.
+> Secrets and credentials **are stored in Git in encrypted form** using **SOPS**.
 > Decryption keys are managed externally and are **not** committed to the repository.
 
-> 🧪 This cluster is used as a learning, testing, and long-running homelab environment.  
+> 🧪 This cluster is used as a learning, testing, and long-running homelab environment.
 > Configurations may evolve as new Kubernetes, Talos, or GitOps features are evaluated.

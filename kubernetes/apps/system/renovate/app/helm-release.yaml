@@ -15,7 +15,7 @@ spec:
         kind: HelmRepository
         name: truecharts
         namespace: flux-system
-  values:  
+  values:
     TZ: Europe/Amsterdam
 
     global:
@@ -28,7 +28,7 @@ spec:
             main:
               env:
                 LOG_LEVEL: debug
-                MEND_RNV_ACCEPT_TOS: y               
+                MEND_RNV_ACCEPT_TOS: y
                 MEND_RNV_GITHUB_APP_ID: ${RENOVATE_APP_ID}
 
     secret:
@@ -37,7 +37,7 @@ spec:
           MEND_RNV_LICENSE_KEY: ${RENOVATE_LICENSE_KEY}
           MEND_RNV_GITHUB_APP_KEY: ${RENOVATE_APP_KEY}
           MEND_RNV_WEBHOOK_SECRET: ${RENOVATE_WEBHOOK_SECRET}
-    
+
     route:
       main:
         enabled: true

@@ -9,4 +9,3 @@ spec:
   type: oci
   interval: 2h
   url: oci://ghcr.io/openebs/charts
-  

@@ -36,7 +36,7 @@ spec:
               - "[RESPONSE_TIME] < 100"
             alerts:
               - type: discord
-              
+
     workload:
       main:
         podSpec:

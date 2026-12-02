@@ -35,12 +35,12 @@ spec:
             main:
               env:
                 HASHEOUS_API_ENABLED: true
-                
+
     secret:
       env-secrets:
         data:
           ROMM_AUTH_SECRET_KEY: "${ROMM_AUTH_SECRET_KEY}"
-  
+
     route:
       main:
         enabled: true
@@ -89,7 +89,7 @@ spec:
         mountPath: /romm/tmp
       nginx-conf:
         enabled: true
-        type: emptyDir        
+        type: emptyDir
         mountPath: /etc/nginx/conf.d
 
     dependencies:

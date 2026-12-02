@@ -48,7 +48,7 @@
     {
       matchPackageNames: ["/flux-operator/", "/flux-instance/"],
       addLabels: ["flux-update"]
-    },    
+    },
     {
       matchPackageNames: ["/longhorn/"],
       addLabels: ["longhorn-update"]

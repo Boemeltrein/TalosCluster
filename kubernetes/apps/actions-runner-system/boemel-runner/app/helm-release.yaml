@@ -24,12 +24,12 @@ spec:
     controllerServiceAccount:
       name: actions-runner-controller
       namespace: actions-runner-system
-    
+
     containerMode:
       type: dind
       # type: kubernetes
       # kubernetesModeWorkVolumeClaim:
-      #   accessModes: 
+      #   accessModes:
       #     - ReadWriteOnce
       #   storageClassName: "openebs-hostpath"
       #   resources:
@@ -54,7 +54,7 @@ spec:
               - mountPath: /var/run/secrets/talos.dev
                 name: talos
                 readOnly: true
-        serviceAccountName: boemel-runner            
+        serviceAccountName: boemel-runner
         volumes:
           - name: talos
             secret:

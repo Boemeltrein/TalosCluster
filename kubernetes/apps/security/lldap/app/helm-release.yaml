@@ -41,7 +41,7 @@ spec:
                 LLDAP_key_file: /data/private_key
 
     lldap:
-      jwtSecret: "${LLDAP_JWT_SECRET}"                
+      jwtSecret: "${LLDAP_JWT_SECRET}"
 
     secret:
       env-secrets:

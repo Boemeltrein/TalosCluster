@@ -111,13 +111,13 @@ jobs:
                 | grep '^kubernetes/repositories/oci/.*\.yaml$' || true
             )
           } | sort -u)"
-          
+
           if [ -z "$files" ]; then
             echo "🔍 No HelmReleases changed"
             echo "matrix=[]" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          
+
           echo "🔍 Detected HelmReleases:"
           printf '%s\n' "$files"
 
@@ -247,7 +247,7 @@ jobs:
       - name: Load dummy env vars from config
         run: |
           yq e '.dummyEnv | to_entries | .[] | "\(.key)=\(.value)"' ci/.config.yaml >> $GITHUB_ENV
-          
+
       # --------------------------------------------------
       # Create ephemeral k3d cluster
       # --------------------------------------------------
@@ -319,5 +319,3 @@ jobs:
           fi
 
           echo "All checks passed"
-
-  

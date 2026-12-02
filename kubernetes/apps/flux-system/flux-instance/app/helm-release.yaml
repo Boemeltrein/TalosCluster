@@ -28,8 +28,8 @@ spec:
         url: ssh://git@github.com/Boemeltrein/TalosCluster.git
         ref: refs/heads/main
         path: kubernetes/flux-entry
-        name: cluster 
-        pullSecret: deploy-key          
+        name: cluster
+        pullSecret: deploy-key
       kustomize:
         patches:
           - # Increase the number of workers
@@ -138,4 +138,4 @@ spec:
           #       value: --log-level=debug
           #   target:
           #     kind: Deployment
-          #     name: (kustomize-controller|helm-controller|source-controller)     
+          #     name: (kustomize-controller|helm-controller|source-controller)

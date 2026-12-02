@@ -18,7 +18,7 @@ spec:
   valuesFrom:
     - kind: ConfigMap
       name: authelia-configfile
-      valuesKey: values.yaml 
+      valuesKey: values.yaml
   values:
     TZ: Europe/Amsterdam
 

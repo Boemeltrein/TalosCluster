@@ -24,8 +24,8 @@ spec:
           containers:
             main:
               env:
-                PROWLARR__SERVER__TRUSTEDNETWORKS: "172.16.0.0/16"     
-     
+                PROWLARR__SERVER__TRUSTEDNETWORKS: "172.16.0.0/16"
+
     route:
       main:
         enabled: true

@@ -10,4 +10,3 @@ resources:
   - helm-release.yaml
   - namespace.yaml
   - podmonitor.yaml
-

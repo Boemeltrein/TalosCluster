@@ -17,7 +17,7 @@ spec:
         namespace: flux-system
   values:
     TZ: Europe/Amsterdam
-  
+
     image:
       repository: ghcr.io/d1ceward/shellyplug-exporter
       tag: v3.3.0
@@ -62,7 +62,7 @@ spec:
       exporter_port: 5000
       plugs:
         - name: server
-          host: 192.168.1.74  
+          host: 192.168.1.74
           port: 80
 
     metrics:

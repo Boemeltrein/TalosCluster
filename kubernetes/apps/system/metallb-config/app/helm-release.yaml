@@ -9,7 +9,7 @@ spec:
   interval: 1h
   dependsOn:
     - name: metallb
-      namespace: metallb  
+      namespace: metallb
   chart:
     spec:
       chart: metallb-config

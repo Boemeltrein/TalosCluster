@@ -14,7 +14,7 @@ spec:
     - inputName: DS_PROMETHEUS
       datasourceName: prometheus
     - inputName: VAR_BLOCKY_URL
-      datasourceName: "https://blocky.${DOMAIN}"  
+      datasourceName: "https://blocky.${DOMAIN}"
   grafanaCom:
     id: 13768
     revision: 8

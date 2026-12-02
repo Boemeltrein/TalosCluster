@@ -29,7 +29,7 @@ spec:
         annotations:
           gatus.home-operations.com/endpoint: |
             conditions:
-              - "[STATUS] == 401"        
+              - "[STATUS] == 401"
         hostnames:
           - dynmap.${DOMAIN}
         integrations:

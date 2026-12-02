@@ -27,7 +27,7 @@ spec:
                 INTERVAL: 3600
                 UPDATE_IPV6: false
                 CF_HOSTS: "wireguard.${DOMAIN},echo.${DOMAIN},minecraft.${DOMAIN},hermitcraft.${DOMAIN}"
- 
+
     secret:
       env-secrets:
         data:

@@ -29,7 +29,7 @@ spec:
         hostnames:
           - blocky.${DOMAIN}
 
-    service:    
+    service:
       dns:
         externalTrafficPolicy: Local
         type: LoadBalancer

@@ -35,10 +35,10 @@ spec:
                 DISPLAY_TIMEZONE: "Europe/Amsterdam"
                 SPEEDTEST_SERVERS: "52857"
                 CACHE_STORE: redis
-    
+
     speedtestTracker:
       appKey: ${SPEEDTEST_TRACKER_APP_KEY}
-      
+
     route:
       main:
         enabled: true

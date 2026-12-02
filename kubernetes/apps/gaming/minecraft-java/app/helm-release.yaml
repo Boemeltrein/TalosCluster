@@ -91,7 +91,7 @@ spec:
                 PVP: "true"
                 LEVEL_TYPE: normal
                 LEVEL: Utopia
-                ONLINE_MODE: "true"                
+                ONLINE_MODE: "true"
                 # The default password is randomly generated on each startup; however, a specific one can be set with RCON_PASSWORD.
                 RCON_PASSWORD: null
                 MEMORY: ""
@@ -133,7 +133,7 @@ spec:
         annotations:
           gatus.home-operations.com/endpoint: |
             conditions:
-              - "[STATUS] == 401"        
+              - "[STATUS] == 401"
         primary: true
         targetSelector:
           bluemap: bluemap
@@ -173,7 +173,7 @@ spec:
     secret:
       env-secrets:
         enabled: false
-    
+
     configmap:
       vanillatweaks:
         enabled: true

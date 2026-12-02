@@ -69,4 +69,4 @@ spec:
         memory: 8Gi
       requests:
         cpu: 1000m
-        memory: 2Gi 
+        memory: 2Gi

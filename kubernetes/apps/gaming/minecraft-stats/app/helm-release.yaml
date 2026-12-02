@@ -43,7 +43,7 @@ spec:
         annotations:
           gatus.home-operations.com/endpoint: |
             conditions:
-              - "[STATUS] == 401"        
+              - "[STATUS] == 401"
         hostnames:
           - mcstats.${DOMAIN}
         integrations:
@@ -114,10 +114,10 @@ spec:
                 - |
                   set -e
                   {{- range $name, $cfg := $.Values.mcstats }}
-                  
+
                   # Create instance dirs
                   mkdir -p /config/{{ $name }}/
-                  
+
                   # Write config.json
                   cat <<EOF > /config/{{ $name }}/config.json
                   {{ $cfg | toJson }}
@@ -130,7 +130,7 @@ spec:
                 PORT: "{{ .Values.service.main.ports.main.port }}"
                 INSTANCES: '{{ keys .Values.mcstats | sortAlpha | join "," }}'
                 INTERVAL_SECONDS: 3600
-                
+
     persistence:
       config:
         enabled: true
