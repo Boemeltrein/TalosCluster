@@ -11,18 +11,19 @@ repos:
       - id: check-yaml
         args: [--allow-multiple-documents, --unsafe]
 
-  # - repo: local
-  #   hooks:
-  #     - id: flate
-  #       name: Check flux resources with flate
-  #       entry: flate test all
-  #       language: system
-  #       pass_filenames: false
-  #       files: ^(kubernetes/|ci/flate/)
-  #       args:
-  #         - --path=./kubernetes/flux-entry
-  #         - --supply=./ci/flate/inputs.yaml
-  #         - --allow-missing-kinds=Secret
-  #         - --api-versions=gateway.envoyproxy.io/v1alpha1/SecurityPolicy
-  #         - --api-versions=barmancloud.cnpg.io/v1/ObjectStore
-  #         - --api-versions=gateway.networking.k8s.io/v1/ListenerSet
+  - repo: local
+    hooks:
+      - id: flate
+        name: Check flux resources with flate
+        entry: flate test all
+        language: system
+        pass_filenames: false
+        files: ^(kubernetes/|ci/flate/)
+        args:
+          - --path=./kubernetes/flux-entry
+          - --supply=./ci/flate/inputs.yaml
+          - --allow-missing-kinds=Secret
+          - "--api-versions=\
+            gateway.envoyproxy.io/v1alpha1/SecurityPolicy,\
+            barmancloud.cnpg.io/v1/ObjectStore,\
+            gateway.networking.k8s.io/v1/ListenerSet"
