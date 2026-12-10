@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: pgadmin
-      version: 22.0.1
+      version: 22.2.0
       sourceRef:
         kind: HelmRepository
         name: truecharts
