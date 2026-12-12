@@ -15,5 +15,5 @@ spec:
       datasourceName: Prometheus
   grafanaCom:
     id: 20417
-    revision: 4
+    revision: 5
   folder: "Storage 💾"
