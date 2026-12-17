@@ -4,14 +4,14 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 components:
   - ../../../../components/notifications/discord
-resources:
-  - helm-release.yaml
-  - konflate.secret.yaml
-  - namespace.yaml
 configMapGenerator:
   - name: konflate-inputs
     namespace: konflate
     files:
       - ../../../../../ci/flate/inputs.yaml
-    # options:
-    #   disableNameSuffixHash: true
+    options:
+      disableNameSuffixHash: true
+resources:
+  - helm-release.yaml
+  - konflate.secret.yaml
+  - namespace.yaml
