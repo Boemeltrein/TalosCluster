@@ -28,8 +28,20 @@ spec:
         gateway.envoyproxy.io/v1alpha1/SecurityPolicy
         barmancloud.cnpg.io/v1/ObjectStore
         gateway.networking.k8s.io/v1/ListenerSet
+      extraEnv:
+        - name: KONFLATE_SUPPLY
+          value: /etc/konflate-supply/inputs.yaml
     secret:
       existingSecret: konflate-secret
+
+    volumes:
+      - name: flate-inputs
+        configMap:
+          name: konflate-inputs
+
+    volumeMounts:
+      - name: flate-inputs
+        mountPath: /etc/konflate-supply
 
     httpRoute:
       enabled: true
