@@ -8,3 +8,10 @@ resources:
   - helm-release.yaml
   - konflate.secret.yaml
   - namespace.yaml
+configMapGenerator:
+  - name: konflate-inputs
+    namespace: konflate
+    files:
+      - ../../../../../ci/flate/inputs.yaml
+    # options:
+    #   disableNameSuffixHash: true
