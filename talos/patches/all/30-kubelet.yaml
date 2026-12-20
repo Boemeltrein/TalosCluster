@@ -1,8 +1,7 @@
 apiVersion: v1alpha1
 kind: KubeletConfig
-extraArgs:
-  rotate-server-certificates: "true"
 config:
+  serverTLSBootstrap: true
   maxPods: 250
   crashLoopBackOff:
     maxContainerRestartPeriod: 60s
