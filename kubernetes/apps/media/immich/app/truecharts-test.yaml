@@ -1,0 +1,29 @@
+---
+# yaml-language-server: $schema=https://k8s-schemas.home-operations.com/source.toolkit.fluxcd.io/gitrepository_v1.json
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: truecharts-immich-test
+  namespace: flux-system
+spec:
+  interval: 1h
+  url: https://github.com/trueforge-org/truecharts.git
+  ref:
+    branch: codex/immich-v4-cache-config
+    commit: "1c8df5f9026324af7cb4949df46ae54ce08949f9"
+  sparseCheckout:
+    - charts/stable/immich
+---
+# yaml-language-server: $schema=https://k8s-schemas.home-operations.com/source.toolkit.fluxcd.io/helmchart_v1.json
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: HelmChart
+metadata:
+  name: immich-test
+  namespace: flux-system
+spec:
+  interval: 1h
+  chart: ./charts/stable/immich
+  reconcileStrategy: Revision
+  sourceRef:
+    kind: GitRepository
+    name: truecharts-immich-test
