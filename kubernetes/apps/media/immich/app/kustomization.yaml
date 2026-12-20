@@ -8,3 +8,4 @@ components:
 resources:
   - helm-release.yaml
   - namespace.yaml
+  - truecharts-test.yaml
