@@ -10,7 +10,6 @@ spec:
   url: https://github.com/trueforge-org/truecharts.git
   ref:
     branch: codex/immich-v4-cache-config
-    commit: "1c8df5f9026324af7cb4949df46ae54ce08949f9"
   sparseCheckout:
     - charts/stable/immich
 ---
