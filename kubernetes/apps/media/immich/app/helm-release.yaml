@@ -21,6 +21,15 @@ spec:
     global:
       stopAll: false
 
+    workload:
+      machinelearning:
+        podSpec:
+          containers:
+            machinelearning:
+              resources:
+                limits:
+                  cpu: 3000m
+
     route:
       main:
         enabled: true
