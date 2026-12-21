@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/devcontainers/spec/main/schemas/devContainer.schema.json",
   "name": "TalosCluster",
-  "image": "oci.trueforge.org/containerforge/devcontainer:4.3.0@sha256:7925b61082898c8856192b64ae38c61d06d00d1d9d37f903c6089c529c60b327",
+  "image": "oci.trueforge.org/containerforge/devcontainer:4.3.0@sha256:b9fe0ec2c9904f61fc005ea1d47a5a9e3cc59f6cc04fe485de22d652590852ab",
   "postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}",
   "customizations": {
     "vscode": {
