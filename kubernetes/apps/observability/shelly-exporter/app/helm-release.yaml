@@ -20,7 +20,7 @@ spec:
 
     image:
       repository: ghcr.io/d1ceward/shellyplug-exporter
-      tag: v3.3.0
+      tag: v3.3.1
       pullPolicy: IfNotPresent
 
     service:
