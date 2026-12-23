@@ -1,4 +1,4 @@
-Version: test-35f55a4c077d
-Commit: 35f55a4c077d138eb53729a5f52b7485e886e372
+Version: 5.2.0
+Commit: 3e9e4f78955ea28e86ba565a8cd50cf6c6dd1642
 Platform: linux/amd64
-Built at: 2026-12-19T23:40:46Z
+Built at: 2026-12-23T19:11:42Z
