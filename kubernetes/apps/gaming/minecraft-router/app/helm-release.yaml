@@ -44,8 +44,6 @@ spec:
             group: services
             url: http://minecraft-router-api.minecraft-router:25564/routes
             interval: 60s
-            headers:
-              Accept: application/json
             ui:
               hide-url: true
               hide-hostname: true
