@@ -42,12 +42,15 @@ spec:
           gatus.home-operations.com/enabled: "true"
           gatus.home-operations.com/endpoint: |
             group: services
+            url: http://minecraft-router-api.minecraft-router:25564/routes
             interval: 60s
+            headers:
+              Accept: application/json
             ui:
               hide-url: true
               hide-hostname: true
             conditions:
-              - "[CONNECTED] == true"
+              - "[STATUS] == 200"
               - "[RESPONSE_TIME] < 100"
             alerts:
               - type: discord
