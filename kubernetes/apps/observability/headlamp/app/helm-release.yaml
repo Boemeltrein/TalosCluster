@@ -10,61 +10,18 @@ spec:
   chart:
     spec:
       chart: headlamp
-      version: 0.46.0
+      version: 0.47.0
       sourceRef:
         kind: HelmRepository
         name: home-ops-mirror
         namespace: flux-system
   values:
-
-    initContainers:
-      - # Generate kubeconfig file. Can be removed when https://github.com/kubernetes-sigs/headlamp/issues/1826 is resolved
-        command:
-          - /bin/sh
-          - "-c"
-          - |
-            kubectl config set-cluster main --server=https://kubernetes.default.svc --certificate-authority=/var/run/secrets/kubernetes.io/serviceaccount/ca.crt
-            kubectl config set-credentials main --token=$(cat /var/run/secrets/kubernetes.io/serviceaccount/token)
-            kubectl config set-context main --cluster=main --user=main
-            kubectl config use-context main
-        env:
-          - name: KUBERNETES_SERVICE_HOST
-            valueFrom:
-              fieldRef:
-                fieldPath: status.hostIP
-          - name: KUBERNETES_SERVICE_PORT
-            value: "6443"
-          - name: KUBECONFIG
-            value: /home/headlamp/.config/Headlamp/kubeconfigs/config
-        image: alpine/kubectl:1.38.0
-        name: create-kubeconfig
-        securityContext:
-          capabilities:
-            drop:
-              - ALL
-          privileged: false
-          readOnlyRootFilesystem: true
-          runAsGroup: 101
-          runAsNonRoot: true
-          runAsUser: 100
-        volumeMounts:
-          - mountPath: /home/headlamp/.config/Headlamp/kubeconfigs
-            name: kubeconfig
-            readOnly: false
-
-    volumes:
-      - name: kubeconfig
-        emptyDir: {}
-    volumeMounts:
-      - mountPath: /home/headlamp/.config/Headlamp/kubeconfigs
-        name: kubeconfig
-        readOnly: true
-
     config:
       watchPlugins: true
+
     pluginsManager:
       enabled: true
-      configContent: |
+      config:
         plugins:
           - name: flux
             source: https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_flux
