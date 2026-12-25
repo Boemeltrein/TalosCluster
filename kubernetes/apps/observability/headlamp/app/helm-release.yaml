@@ -19,6 +19,8 @@ spec:
     config:
       unsafeUseServiceAccountToken: true
       watchPlugins: true
+      extraArgs:
+        - --log-level=warn
 
     clusterRoleBinding:
       create: true
