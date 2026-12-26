@@ -79,16 +79,10 @@ spec:
     dependencies:
       postgresql:
         operator:
-          type: vectorchord
-          pgVersion: 18    
+          pgVersion: 19   
           cluster:
             instances: 1
-            singleNode: true
-            imageName: ghcr.io/cloudnative-pg/postgresql:18.7-standard-trixie
-            extensions:
-              - name: vchord
-                image:
-                  reference: ghcr.io/pgsty/cnpg/vchord:1.5.0-18               
+            singleNode: true         
           mode: recovery
           backups:
             enabled: true
