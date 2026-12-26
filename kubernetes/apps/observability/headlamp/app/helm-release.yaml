@@ -42,6 +42,10 @@ spec:
             source: https://artifacthub.io/packages/headlamp/headlamp-metallb-plugin/headlamp-metallb-plugin
             # renovate: datasource=github-releases depName=YotamKorah/headlamp-metallb-plugin
             version: 0.5.1
+          - name: helm-plugin
+            source: https://artifacthub.io/packages/headlamp/helm-plugin/helm-plugin
+            # renovate: datasource=github-releases depName=vinish86/helm-headlamp
+            version: 0.1.0
 
     service:
       type: LoadBalancer
