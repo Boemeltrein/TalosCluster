@@ -38,6 +38,10 @@ spec:
             source: https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_cert-manager
             # renovate: datasource=docker depName=ghcr.io/headlamp-k8s/headlamp-plugin-cert-manager
             version: 0.1.1
+          - name: metallb
+            source: https://artifacthub.io/packages/headlamp/headlamp-metallb-plugin/headlamp-metallb-plugin
+            # renovate: datasource=github-releases depName=YotamKorah/headlamp-metallb-plugin
+            version: 0.5.1
 
     service:
       type: LoadBalancer
