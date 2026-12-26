@@ -15,6 +15,29 @@ spec:
         kind: HelmRepository
         name: prometheus-community
         namespace: flux-system
+  postRenderers:
+    - kustomize:
+        patches:
+          - target:
+              group: monitoring.coreos.com
+              version: v1
+              kind: ServiceMonitor
+              name: kube-prometheus-stack-kubelet
+            # Keep CPU throttling seconds for Kubernetes Views.
+            # Verify the endpoint and drop rule before patching by index.
+            patch: |-
+              - op: test
+                path: /spec/endpoints/1/path
+                value: /metrics/cadvisor
+              - op: test
+                path: /spec/endpoints/1/metricRelabelings/0
+                value:
+                  action: drop
+                  sourceLabels: [__name__]
+                  regex: 'container_cpu_(cfs_throttled_seconds_total|load_average_10s|system_seconds_total|user_seconds_total)'
+              - op: replace
+                path: /spec/endpoints/1/metricRelabelings/0/regex
+                value: 'container_cpu_(load_average_10s|system_seconds_total|user_seconds_total)'
   values:
 
     crds:
