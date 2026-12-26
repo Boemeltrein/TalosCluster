@@ -79,6 +79,8 @@ spec:
     dependencies:
       postgresql:
         operator:
+          type: vectorchord
+          pgVersion: 19
           cluster:
             instances: 1
             singleNode: true
