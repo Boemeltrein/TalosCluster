@@ -82,6 +82,12 @@ spec:
           type: vectorchord
           pgVersion: 18
           cluster:
+            imageName: ghcr.io/cloudnative-pg/postgresql:18.7-standard-trixie
+            extensions:
+              - name: vchord
+                image:
+                  reference: ghcr.io/pgsty/cnpg/vchord:1.5.0-18          
+          cluster:
             instances: 1
             singleNode: true
           mode: recovery
