@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: sonarr
-      version: 29.2.1
+      version: 29.3.0
       sourceRef:
         kind: HelmRepository
         name: truecharts
