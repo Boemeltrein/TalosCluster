@@ -79,10 +79,10 @@ spec:
     dependencies:
       postgresql:
         operator:
-          pgVersion: 19   
+          pgVersion: 19
           cluster:
             instances: 1
-            singleNode: true         
+            singleNode: true
           mode: recovery
           backups:
             enabled: true

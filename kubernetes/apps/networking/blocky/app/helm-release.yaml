@@ -116,6 +116,7 @@ spec:
 
     dependencies:
       postgresql:
+        pgVersion: 19
         operator:
           cluster:
             instances: 1
