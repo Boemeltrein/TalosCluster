@@ -8,6 +8,7 @@ resources:
   - external-services
   - flux-system
   - gaming
+  - home
   - home-automation
   - kube-system
   - media
