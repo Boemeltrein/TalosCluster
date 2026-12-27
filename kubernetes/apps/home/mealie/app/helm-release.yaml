@@ -26,7 +26,7 @@ spec:
           default_group: Home
           default_household: Family
           # Set the public URL for notifications and login callbacks. Leave empty to use Mealie's default.
-          base_url: ""
+          base_url: "https://mealie.${DOMAIN}"
           # Enable the interactive Swagger UI at /docs.
           api_docs: false
           # Session lifetime in hours.
