@@ -12,8 +12,11 @@ spec:
     name: flux-operator
     namespace: flux-system
   values:
+    reporting:
+      interval: 30s
     serviceMonitor:
       create: true
+      interval: 30s
     web:
       config:
         authentication:
