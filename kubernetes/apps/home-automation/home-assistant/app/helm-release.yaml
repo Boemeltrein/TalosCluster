@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: home-assistant
-      version: 33.5.1
+      version: 33.5.2
       sourceRef:
         kind: HelmRepository
         name: truecharts
