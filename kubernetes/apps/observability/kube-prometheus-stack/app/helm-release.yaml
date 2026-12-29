@@ -43,7 +43,6 @@ spec:
         storage:
           volumeClaimTemplate:
             spec:
-              # storageClassName: longhorn
               resources:
                 requests:
                   storage: 1Gi
@@ -93,17 +92,16 @@ spec:
 
     prometheusOperator:
       revisionHistoryLimit: 3
-      # Use EndpointSlice instead of deprecated Endpoints
       kubeletEndpointsEnabled: false
       kubeletEndpointSliceEnabled: true
 
     prometheus:
       route:
         main:
+          enabled: true
           annotations:
             gatus.home-operations.com/endpoint: |
               name: prometheus
-          enabled: true
           parentRefs:
             - name: envoy-internal
               namespace: envoy-gateway
@@ -116,22 +114,20 @@ spec:
         ruleSelectorNilUsesHelmValues: false
         scrapeConfigSelectorNilUsesHelmValues: false
         serviceMonitorSelectorNilUsesHelmValues: false
-        walCompression: true
         serviceDiscoveryRole: EndpointSlice
         enableFeatures:
           - memory-snapshot-on-shutdown
         retention: 30d
-        retentionSize: 75GB
+        retentionPercentage: 75
         resources:
           requests:
             cpu: 100m
-            memory: 500Mi
+            memory: 1Gi
           limits:
-            memory: 2000Mi
+            memory: 2Gi
         storageSpec:
           volumeClaimTemplate:
             spec:
-              # storageClassName: longhorn
               resources:
                 requests:
                   storage: 100Gi
