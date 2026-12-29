@@ -48,13 +48,6 @@ spec:
                 requests:
                   storage: 1Gi
 
-    # grafana:
-    #   enabled: false
-    #   forceDeployDatasources: true
-    #   forceDeployDashboards: true
-    #   defaultDashboardsEnabled: true
-    #   defaultDashboardsTimezone: Europe/Amsterdam
-
     grafana:
       enabled: false
       forceDeployDashboards: true
