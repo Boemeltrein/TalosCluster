@@ -137,4 +137,4 @@ spec:
     defaultRules:
       ## Disabled PrometheusRule alerts
       disabled:
-         NodeMemoryHighUtilization: true
+        NodeMemoryHighUtilization: true
