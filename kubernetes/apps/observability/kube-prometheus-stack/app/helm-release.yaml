@@ -72,7 +72,6 @@ spec:
         - pods=[*]
         - deployments=[*]
         - persistentvolumeclaims=[*]
-
       prometheus:
         monitor:
           enabled: true
