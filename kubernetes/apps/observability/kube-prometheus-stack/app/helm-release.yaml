@@ -93,9 +93,8 @@ spec:
 
     prometheusOperator:
       revisionHistoryLimit: 3
-      ## Create Endpoints objects for kubelet targets.
+      # Use EndpointSlice instead of deprecated Endpoints
       kubeletEndpointsEnabled: false
-      ## Create EndpointSlice objects for kubelet targets.
       kubeletEndpointSliceEnabled: true
 
     prometheus:
