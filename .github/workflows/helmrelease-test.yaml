@@ -19,7 +19,7 @@ permissions:
 
 env:
   # renovate: datasource=github-releases depName=jdx/mise
-  MISE_VERSION: 2026.12.23
+  MISE_VERSION: 2027.1.1
 
 jobs:
   detect:
